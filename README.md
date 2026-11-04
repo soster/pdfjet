@@ -1,5 +1,5 @@
 # PDFjet
-[![License](https://img.shields.io/badge/License-BSD%202--Clause-orange.svg)](https://opensource.org/licenses/BSD-2-Clause)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 ### About
 PDFjet is a programming library that enables universal reporting in your web or desktop application, without forcing your user to install special software. Virtually all personal and business users will be able to see your reports exactly the way that you designed them.
